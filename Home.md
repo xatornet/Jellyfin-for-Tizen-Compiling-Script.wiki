@@ -117,7 +117,7 @@
 
 3. Then right click again that TV, press Install App, then select the compiled "Jellyfin.wgt" file and it should install it in your TV.
 
-(For more info on deploying visit [Jellyfin-Tizen Wiki](https://github.com/jellyfin/jellyfin-tizen/wiki))
+``(For more info on deploying visit [Jellyfin-Tizen Wiki](https://github.com/jellyfin/jellyfin-tizen/wiki))
  
 4. Enjoy :-)
 
