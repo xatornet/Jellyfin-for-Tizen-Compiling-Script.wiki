@@ -99,7 +99,7 @@
 
 11. Then, if everything is right, you'll get a "Jellyfin.wgt"file signed with your certificate ready to be installed on those TVs.
 
-Your compiled release will be here: `C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt`
+**Your compiled release will be here: `C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt`**
 
 ![image](https://user-images.githubusercontent.com/43992639/196510115-4df9739c-1ddc-45b3-899b-2a4b4bf90e75.png)
 
