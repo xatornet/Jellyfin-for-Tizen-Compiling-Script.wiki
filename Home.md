@@ -17,11 +17,19 @@
 
 3. Now, download [JellyfinCompileScript.ps1](https://github.com/xatornet/Jellyfin-for-Tizen-Compiling-Script/blob/main/JellyfinCompileScript.ps1) from this repo and save it somewhere.
 
+3.1 IMPORTANT: Be sure to unlock the PS1 file you've downloaded or Windows won't allow to execute it even with RemoteSigned Execution Privileges
+
+![image](https://user-images.githubusercontent.com/43992639/196510807-74c7fe9b-4705-4cde-a52b-8f1bbd5f1825.png)
+
+
 4. Open a Powershell terminal directed to the folder where JellyfinCompileScript.ps1 has been downloaded and execute it
 
 ![image](https://user-images.githubusercontent.com/43992639/196507719-3ee5acea-51fb-48c7-9eb9-e8319306269d.png)
 
 5. From this point, the script will do some requirement checks and do its stuff. Let it work and wait till you are asked to continue to the next step.
+
+![image](https://user-images.githubusercontent.com/43992639/196511212-762c89ea-e0cc-4a9f-aa7b-fd0fb4ea4fbd.png)
+
 
 6. Open Tizen Studio Package Manager, and install Native CLI:
 
