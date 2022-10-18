@@ -15,19 +15,25 @@
 
 `Set-ExecutionPolicy RemoteSigned`
 
-3. Now, download the Script file from this repo 
+3. Now, download [JellyfinCompileScript.ps1](https://github.com/xatornet/Jellyfin-for-Tizen-Compiling-Script/blob/main/JellyfinCompileScript.ps1) from this repo and save it somewhere.
 
-2. Open Tizen Studio Package Manager, and install Native CLI:
+4. Open a Powershell terminal directed to the folder where JellyfinCompileScript.ps1 has been downloaded and execute it
+
+![image](https://user-images.githubusercontent.com/43992639/196507719-3ee5acea-51fb-48c7-9eb9-e8319306269d.png)
+
+5. From this point, the script will do some requirement checks and do its stuff. Let it work and wait till you are asked to continue to the next step.
+
+6. Open Tizen Studio Package Manager, and install Native CLI:
 
 ![image](https://user-images.githubusercontent.com/43992639/196498144-5006bdaa-8f0e-46bb-bf6d-1fac9dad4233.png)
 
-3. Install Certificate Manager and Samsung Certificate Extension as well:
+7. Install Certificate Manager and Samsung Certificate Extension as well:
 
 ![image](https://user-images.githubusercontent.com/43992639/196498744-2608f6e4-fcd4-499f-9731-37f5f04606f3.png)
 
-4. Register on Samsung.
+8. Register on Samsung.
 
-5. Setup Samsung certificate in Certificate Manager and Device Manager:
+9. Setup Samsung certificate in Certificate Manager and Device Manager:
 
 > * Open Certificate Manager and add a new one
 
@@ -81,8 +87,13 @@
 
 ![image](https://user-images.githubusercontent.com/43992639/196504824-d5a223f1-762f-43ad-bd35-2e129e176c0a.png)
 
+10. Once you're done, press OK on the script message and let it compile everything.
 
+11. Then, if everything is right, you'll get a "Jellyfin.wgt"file signed with your certificate ready to be installed on those TVs.
 
+Your compiled release will be here: `C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt`
+
+![image](https://user-images.githubusercontent.com/43992639/196510115-4df9739c-1ddc-45b3-899b-2a4b4bf90e75.png)
 
 
 
