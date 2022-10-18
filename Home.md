@@ -67,11 +67,11 @@
 
 ![image](https://user-images.githubusercontent.com/43992639/196500843-8e9b50bc-ecc3-4197-a5fc-a3bc95aa94e2.png)
 
-> * Now create a new distributor certificate
+> * Great, now you have everything ready
 
 ![image](https://user-images.githubusercontent.com/43992639/196504703-103108fe-b167-44e0-ba82-e489705f6628.png)
 
-> * Now create a new distributor certificate
+> * This should be the end of the Tizen Certificate Manager
 
 ![image](https://user-images.githubusercontent.com/43992639/196504824-d5a223f1-762f-43ad-bd35-2e129e176c0a.png)
 
