@@ -7,7 +7,7 @@
 * Yarn (the script will automatically install it using Node)
 * A Samsung account
 
-## Getting Started
+## Getting Started & Using the Script
 
 1. Open Powershell **with Admin Privileges**
 
@@ -102,6 +102,11 @@
 Your compiled release will be here: `C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt`
 
 ![image](https://user-images.githubusercontent.com/43992639/196510115-4df9739c-1ddc-45b3-899b-2a4b4bf90e75.png)
+
+12. (Optional) If you want to disable execution scripts again, open a Powershell terminal again as admin and write:
+
+`Set-ExecutionPolicy Restricted`
+
 
 
 
