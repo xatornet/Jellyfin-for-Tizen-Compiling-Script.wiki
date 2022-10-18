@@ -23,27 +23,58 @@
 
 5. Setup Samsung certificate in Certificate Manager and Device Manager:
 
+> * Open Certificate Manager and add a new one
+
 ![image](https://user-images.githubusercontent.com/43992639/196499761-416915d9-e777-4bcb-b370-977d9b367b1c.png)
+
+> * Select Samsung certificate profile
 
 ![image](https://user-images.githubusercontent.com/43992639/196499870-0cf355f5-ef4d-4495-a9ea-3fb2afb63c8e.png)
 
+> * Select TV device type
+
 ![image](https://user-images.githubusercontent.com/43992639/196499911-c909c97e-3954-4e65-bd96-73b3229b8b86.png)
+
+> * Pick a name for your certificate profile
 
 ![image](https://user-images.githubusercontent.com/43992639/196499955-b02ab859-f3aa-4bb7-8388-02676431e5e3.png)
 
+> * Create a new author
+
 ![image](https://user-images.githubusercontent.com/43992639/196500001-31d400cb-3ca5-4148-8899-5f99dd0872e4.png)
+
+> * Pick a name and a password for the certificate
 
 ![image](https://user-images.githubusercontent.com/43992639/196500193-4875bb29-327e-4838-b998-2f02609d7bf9.png)
 
+> * Sign in to your Samsung Account
+
 ![image](https://user-images.githubusercontent.com/43992639/196500292-c1ffdc95-835b-4569-8b56-c6b29c729db3.png)
+
+> * Once logged in, the author certificate will be created
 
 ![image](https://user-images.githubusercontent.com/43992639/196500619-3830e620-cdd2-4bb9-aa14-d65a0181e811.png)
 
+> * Now create a new distributor certificate
+
 ![image](https://user-images.githubusercontent.com/43992639/196500691-b08b0fa7-9fde-4564-94c7-dce4d5434658.png)
+
+> * Now, pause the Certificate Manager for a moment, and go to the Device Manager, and Add each an every TV that you **should already have on DEV MODE ENABLED**. Right click on them and press DUID, to get their DUID number (copy it somewhere).
 
 ![image](https://user-images.githubusercontent.com/43992639/196501285-6d17c112-a48a-4b55-aca6-42143e5555c2.png)
 
+> * Resume the Certificate Manager setup and add on the list every DUID number for every TV you want Jellyfin installed into.
+
 ![image](https://user-images.githubusercontent.com/43992639/196500843-8e9b50bc-ecc3-4197-a5fc-a3bc95aa94e2.png)
+
+> * Now create a new distributor certificate
+
+![image](https://user-images.githubusercontent.com/43992639/196504703-103108fe-b167-44e0-ba82-e489705f6628.png)
+
+> * Now create a new distributor certificate
+
+![image](https://user-images.githubusercontent.com/43992639/196504824-d5a223f1-762f-43ad-bd35-2e129e176c0a.png)
+
 
 
 
