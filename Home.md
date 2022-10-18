@@ -107,7 +107,15 @@ Your compiled release will be here: `C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt`
 
 `Set-ExecutionPolicy Restricted`
 
+## Deploying the App to the TV
 
+1. Open Tizen Studio Device Manager
 
+2. Select your TV, right click it and select "Permit to install applications" to install your certificate on that TV.
 
+![image](https://user-images.githubusercontent.com/43992639/196501285-6d17c112-a48a-4b55-aca6-42143e5555c2.png)
+
+3. Then right click again that TV, press Install App, then select the compiled "Jellyfin.wgt" file and it should install it in your TV.
+
+4. Enjoy :-)
 
