@@ -1,6 +1,6 @@
 # Welcome to the Jellyfin-for-Tizen-Compiling-Script wiki!
 
-## Prerequisites
+## Software Prerequisites
 * [Tizen Studio 4.6 with IDE](https://developer.tizen.org/development/tizen-studio/download)
 * [Git](https://git-scm.com/download/win)
 * [Node.js 14+](https://nodejs.org/en/download/)
@@ -9,7 +9,13 @@
 
 ## Getting Started
 
-1. Install prerequisites.
+1. Open Powershell **with Admin Privileges**
+
+2. Enable Script Execution (it's disabled by default on Windows):
+
+`Set-ExecutionPolicy RemoteSigned`
+
+3. Now, download the Script file from this repo 
 
 2. Open Tizen Studio Package Manager, and install Native CLI:
 
