@@ -17,7 +17,7 @@
 > Set-ExecutionPolicy RemoteSigned
 > ```
 
-3. Now, download JellyfinCompileScript.ps1 from [Releases](https://github.com/xatornet/Jellyfin-for-Tizen-Compiling-Script/releases) and save it somewhere known.
+3. Now, download JellyfinCompileScript.ps1 from [Releases](https://github.com/xatornet/Jellyfin-for-Tizen-Compiling-Script/releases) and save it somewhere known. **NOTE:** If you don't download the script from there, or use the RAW button to download it, **getting it directly from the repo won't work.**
 
 > 3.1 IMPORTANT: Be sure to unlock the PS1 file you've downloaded or Windows won't allow to execute it even with RemoteSigned Execution Privileges
 
