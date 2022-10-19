@@ -17,11 +17,11 @@
 > Set-ExecutionPolicy RemoteSigned
 > ```
 
-3. Now, download [JellyfinCompileScript.ps1](https://github.com/xatornet/Jellyfin-for-Tizen-Compiling-Script/blob/main/JellyfinCompileScript.ps1) from this repo and save it somewhere.
+3. Now, download JellyfinCompileScript.ps1 from [Releases](https://github.com/xatornet/Jellyfin-for-Tizen-Compiling-Script/releases) and save it somewhere known.
 
-3.1 IMPORTANT: Be sure to unlock the PS1 file you've downloaded or Windows won't allow to execute it even with RemoteSigned Execution Privileges
+> 3.1 IMPORTANT: Be sure to unlock the PS1 file you've downloaded or Windows won't allow to execute it even with RemoteSigned Execution Privileges
 
-![image](https://user-images.githubusercontent.com/43992639/196510807-74c7fe9b-4705-4cde-a52b-8f1bbd5f1825.png)
+> ![image](https://user-images.githubusercontent.com/43992639/196510807-74c7fe9b-4705-4cde-a52b-8f1bbd5f1825.png)
 
 
 4. Open a Powershell terminal directed to the folder where JellyfinCompileScript.ps1 has been downloaded and execute it
