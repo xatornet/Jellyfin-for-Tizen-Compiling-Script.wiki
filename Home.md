@@ -13,7 +13,9 @@
 
 2. Enable Script Execution (it's disabled by default on Windows):
 
-`Set-ExecutionPolicy RemoteSigned`
+> ```console
+> Set-ExecutionPolicy RemoteSigned
+> ```
 
 3. Now, download [JellyfinCompileScript.ps1](https://github.com/xatornet/Jellyfin-for-Tizen-Compiling-Script/blob/main/JellyfinCompileScript.ps1) from this repo and save it somewhere.
 
@@ -99,13 +101,19 @@
 
 11. Then, if everything is right, you'll get a "Jellyfin.wgt"file signed with your certificate ready to be installed on those TVs.
 
-**Your compiled release will be here: `C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt`**
+**Your compiled release will be here:** 
+
+> ```console
+> C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt
+> ```
 
 ![image](https://user-images.githubusercontent.com/43992639/196510115-4df9739c-1ddc-45b3-899b-2a4b4bf90e75.png)
 
 12. (Optional) If you want to disable execution scripts again, open a Powershell terminal again as admin and write:
 
-`Set-ExecutionPolicy Restricted`
+> ```console
+> Set-ExecutionPolicy Restricted
+> ```
 
 ## Deploying the App to the TV
 
