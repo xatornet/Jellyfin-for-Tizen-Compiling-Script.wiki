@@ -117,6 +117,8 @@
 
 ## Deploying the App to the TV
 
+Deprecreated:
+> ```console
 1. Open Tizen Studio Device Manager
 
 2. Select your TV, right click it and select "Permit to install applications" to install your certificate on that TV.
@@ -124,8 +126,38 @@
 ![image](https://user-images.githubusercontent.com/43992639/196501285-6d17c112-a48a-4b55-aca6-42143e5555c2.png)
 
 3. Then right click again that TV, press Install App, then select the compiled "Jellyfin.wgt" file and it should install it in your TV.
+> ```
 
-> (For more info on deploying visit [Jellyfin-Tizen Wiki](https://github.com/jellyfin/jellyfin-tizen/wiki))
+Updated for Windows:
+1. Copy "Jellyfin.wgt" from:
+
+> ```console
+> C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt
+> ```
+
+to
+
+> ```console
+> C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt
+> ```
+
+2. Go to "tools/ide/bin/" inside "tizen-studio" folder, and paste "Jellyfin.wgt" near "Tizen.bat" file.
+
+3. Use this command to allow install apps with the installed cert:
+
+> ```console
+> tizen.bat install-permit
+> ```
+
+4. Use this command to push and install the app:
+
+> ```console
+> tizen.bat install -n Jellyfin.wgt -t XXXXXXXXXXXXXXXX
+> ```
+
+where XXXXXXXXXX stands for the name of your TV, previously added to Device Manager. (for instance EU55xxxxxx)
+
+> (For more info on deploying use "tizen.bat" command, it will show you the options)
  
 4. Enjoy :-)
 
