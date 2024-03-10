@@ -17,7 +17,7 @@
 > Set-ExecutionPolicy RemoteSigned
 > ```
 
-3. Now, download JellyfinCompileScript.ps1 from [Releases](https://github.com/xatornet/Jellyfin-for-Tizen-Compiling-Script/releases) and save it somewhere known. **NOTE:** If you don't download the script from there, or use the RAW button to download it, **getting it directly from the repo won't work.**
+3. Now, download your script of choice, any ps1 file from using the RAW button to download it.
 
 > 3.1 IMPORTANT: Be sure to unlock the PS1 file you've downloaded or Windows won't allow to execute it even with RemoteSigned Execution Privileges
 
@@ -101,10 +101,10 @@
 
 11. Then, if everything is right, you'll get a "Jellyfin.wgt"file signed with your certificate ready to be installed on those TVs.
 
-**Your compiled release will be here:** 
+**Your compiled release will be next to the script ps1 file:** 
 
 > ```console
-> C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt
+> .\Jellyfin.wgt
 > ```
 
 ![image](https://user-images.githubusercontent.com/43992639/196510115-4df9739c-1ddc-45b3-899b-2a4b4bf90e75.png)
@@ -117,8 +117,9 @@
 
 ## Deploying the App to the TV
 
-Deprecreated:
-> ```console
+<details>
+<summary>Deprecreated:</summary>
+
 1. Open Tizen Studio Device Manager
 
 2. Select your TV, right click it and select "Permit to install applications" to install your certificate on that TV.
@@ -126,38 +127,33 @@ Deprecreated:
 ![image](https://user-images.githubusercontent.com/43992639/196501285-6d17c112-a48a-4b55-aca6-42143e5555c2.png)
 
 3. Then right click again that TV, press Install App, then select the compiled "Jellyfin.wgt" file and it should install it in your TV.
-> ```
+
+</details>
 
 Updated for Windows:
-1. Copy "Jellyfin.wgt" from:
+1. **With your Tizen Device Manager open, and with all your TVs listed and connected**, open your powershell window, and type this:
 
 > ```console
-> C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt
+> $env:Path +=";C:\tizen-studio\tools\ide\bin"
 > ```
 
-to
+2. With that, you have added the path of Tizen Studio IDE tools as a temporary variable to Windows env.
+
+3. Now, use this command to allow install apps with the installed cert:
 
 > ```console
-> C:\Jellyfin\jellyfin-tizen\Jellyfin.wgt
-> ```
-
-2. Go to "tools/ide/bin/" inside "tizen-studio" folder, and paste "Jellyfin.wgt" near "Tizen.bat" file.
-
-3. Use this command to allow install apps with the installed cert:
-
-> ```console
-> tizen.bat install-permit
+> tizen install-permit
 > ```
 
 4. Use this command to push and install the app:
 
 > ```console
-> tizen.bat install -n Jellyfin.wgt -t XXXXXXXXXXXXXXXX
+> tizen install -n Jellyfin.wgt -t XXXXXXXXXXXXXXXX
 > ```
 
 where XXXXXXXXXX stands for the name of your TV, previously added to Device Manager. (for instance EU55xxxxxx)
 
-> (For more info on deploying use "tizen.bat" command, it will show you the options)
+> (For more info on deploying use "tizen" command, it will show you the options)
  
-4. Enjoy :-)
+5. Enjoy :-)
 
