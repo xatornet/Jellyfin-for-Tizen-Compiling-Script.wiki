@@ -1,7 +1,7 @@
 # Welcome to the Jellyfin-for-Tizen-Compiling-Script wiki!
 
 ## Software Prerequisites
-* [Tizen Studio 4.6 with IDE](https://developer.tizen.org/development/tizen-studio/download)
+* [Tizen Studio 4.6+ with IDE](https://developer.tizen.org/development/tizen-studio/download)
 * [Git](https://git-scm.com/download/win)
 * [Node.js 14+](https://nodejs.org/en/download/)
 * Yarn (the script will automatically install it using Node)
